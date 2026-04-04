@@ -25,12 +25,20 @@
 
     --clr-text-primary: #181818;
     --clr-text-primary-dim: #666666;
-    --clr-text-secondary: #ebebeb;
+    --clr-text-primary-inverse: #e7e7e7;
+    --clr-text-primary-dim-inverse: rgb(153, 153, 153);
+    --clr-text-secondary: #dadada;
+
     --clr-bg: #d7d7d7;
     --clr-bg-light: #f0f0f0;
+    --clr-bg-inverse: #282828;
+    --clr-bg-light-inverse: #0f0f0f;
     --clr-primary: #167ce9;
     --clr-primary-light: #4596ed;
+    --clr-primary-dark-theme: #0d5bb3;
+    --clr-primary-dark-theme-light: #1a6dc9;
     --clr-accent: #e98316;
+
     --icon-fill: #333333;
     --icon-fill-hover: #121212;
     --icon-fill-inverse: #dedede;
@@ -44,6 +52,18 @@
     --gap: 16px;
 
     --card-box-shadow: 1px 2px 4px 1px rgba(0, 0, 0, 0.219);
+}
+
+:root.dark {
+    --clr-bg: var(--clr-bg-inverse);
+    --clr-bg-light: var(--clr-bg-light-inverse);
+    --clr-primary: var(--clr-primary-dark-theme);
+    --clr-primary-light: var(--clr-primary-dark-theme-light);
+
+    --clr-text-primary: var(--clr-text-primary-inverse);
+
+    --icon-fill: var(--icon-fill-inverse);
+    --icon-fill-hover: var(--icon-fill-inverse-hover);
 }
 
 body{
@@ -241,7 +261,6 @@ input[type="search"]:not(:focus, :active)::-webkit-search-cancel-button {
     display: grid;
     grid-template-rows: min-content min-content min-content;
     justify-items: start;
-    justify-content: start;
     gap: calc(var(--gap)*2);
 }
 
